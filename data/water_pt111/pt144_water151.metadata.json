@@ -1,0 +1,34 @@
+{
+  "source_doi": "10.12463/AI4EC/8NPZZC",
+  "source_file": "IF-Pt-111-225-H2O-X-AIMD_Le_2017_PhysRevLett.traj.zip",
+  "source_archive_md5": "8709fadbac24b794885c5d634f019dd2",
+  "source_frame_count": 17091,
+  "selected_frame_count": 503,
+  "first_source_frame": 0,
+  "last_source_frame": 17068,
+  "source_stride": 34,
+  "source_timestep_fs": 0.5,
+  "output_timestep_fs": 17.0,
+  "selected_duration_fs": 8534.0,
+  "composition": "Pt144O151H302 (Pt144 + 151 H2O)",
+  "cell_from_pdb_cryst1": {
+    "lengths_angstrom": [
+      16.868999481201172,
+      16.868999481201172,
+      27.886999130249023
+    ],
+    "angles_degrees": [
+      90.0,
+      90.0,
+      120.0
+    ]
+  },
+  "source_method": "CP2K AIMD; PBE-D3; NVT at 330 K",
+  "license": "CC BY 4.0",
+  "transformations": [
+    "selected every 34th frame without removing atoms",
+    "decoded deposited XTC coordinates using MDAnalysis",
+    "applied the constant periodic cell from topology.pdb CRYST1 to each frame",
+    "converted PDB/XTC topology and coordinates to gzip-compressed extended XYZ"
+  ]
+}

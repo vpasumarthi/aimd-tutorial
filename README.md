@@ -8,26 +8,26 @@ Jupyter Book and published to GitHub Pages.
 
 ## What it covers
 
-Three self-contained tutorials, each pairing VASP input templates (for running
-on HPC) with Python analysis of precomputed trajectory data:
+Three self-contained tutorials pair VASP input sketches for HPC work with
+Python analysis that runs locally or in Colab:
 
-1. **Bulk liquid water** (`notebooks/01_bulk_water.ipynb`): NVT AIMD of 32 H2O,
-   radial distribution functions, mean squared displacement, and the
-   self-diffusion coefficient.
+1. **Bulk liquid water** (`notebooks/01_bulk_water.ipynb`): a 64 H2O setup,
+   radial distribution functions, validated periodic unwrapping, and a
+   qualitative mean squared displacement analysis.
 2. **Water on Pt(111)** (`notebooks/02_water_on_pt111.ipynb`): metal-water slab
-   setup with pymatgen, water density profiles, and molecular orientation
-   analysis near the surface.
+   setup at a minimal scale, followed by density, orientation, and lateral-RDF
+   analysis of a published Pt144 + 151 H2O trajectory.
 3. **Constrained MD / Blue-Moon ensemble** (`notebooks/03_constrained_md.ipynb`):
-   free energy profiles along a reaction coordinate via constrained AIMD and
-   thermodynamic integration.
+   correct ICONST and REPORT syntax, defensive `b_m>` parsing, and integration
+   of clearly labeled synthetic example data.
 
 ## What needs VASP/HPC vs. Colab/local
 
 The AIMD simulations themselves run with VASP on an HPC cluster. Everything else
 (structure setup and all trajectory analysis) runs in Google Colab or locally
 with the Python stack in `requirements.txt`. See the landing page (`intro.md`)
-for the full breakdown. The analysis cells read precomputed VASP outputs from
-`data/`; supply your own from your runs.
+for the full breakdown. Compact, openly licensed trajectory subsets and
+synthetic constrained-MD excerpts are included in `data/`.
 
 ## Build locally
 
@@ -41,6 +41,9 @@ jupyter-book build .
 # 3. Open the rendered site
 open _build/html/index.html
 ```
+
+The build executes all three notebooks from their cleared source state and
+stops on execution errors. The included tutorial data must be present.
 
 To check links:
 
@@ -56,10 +59,10 @@ Pushes to `main` trigger the GitHub Actions workflow in
 
 ## Data and VASP notes
 
-- VASP is licensed software and is not run in the notebooks or in Colab. The
-  notebooks provide INCAR, KPOINTS, POSCAR, POTCAR, and (for constrained MD)
-  ICONST templates for running on your own cluster.
-- No VASP binaries, POTCAR data, or proprietary outputs are shipped.
-- The `data/` directories hold placeholders. Copy the relevant VASP outputs
-  (`XDATCAR`, `OSZICAR`, `REPORT`) from your runs into `data/<system>/` before
-  running the analysis cells.
+- VASP is licensed software and is not run in the notebooks or in Colab.
+- No VASP binaries, POTCAR data, or proprietary VASP outputs are shipped.
+- Bulk-water and Pt-water analyses use documented CC BY 4.0 temporal subsets
+  in compressed extended XYZ, not files presented as VASP output.
+- Constrained-MD analysis uses synthetic, format-authentic REPORT excerpts.
+- Reproducible data-generation scripts and exact provenance are in `scripts/`
+  and the README beside each dataset.

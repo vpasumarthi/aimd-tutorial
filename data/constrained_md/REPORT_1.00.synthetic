@@ -1,0 +1,642 @@
+# SYNTHETIC TUTORIAL EXCERPT. NOT PRODUCED BY VASP.
+# Illustrative constrained coordinate xi = 1.00 angstrom
+# MD step 1
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.335435E+00  9.410368E-01 -1.456514E-02 -1.270400E+00
+# MD step 2
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.144339E+00  9.430188E-01 -1.797085E-02 -1.096080E+00
+# MD step 3
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.314265E+00  9.443371E-01 -2.115933E-02 -1.261090E+00
+# MD step 4
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.540540E+00  9.449538E-01 -2.409204E-02 -1.478505E+00
+# MD step 5
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.751522E+00  9.448511E-01 -2.673353E-02 -1.680187E+00
+# MD step 6
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.581048E+00  9.440319E-01 -2.905187E-02 -1.519986E+00
+# MD step 7
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.229806E+00  9.425198E-01 -3.101904E-02 -1.188352E+00
+# MD step 8
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.041832E+00  9.403585E-01 -3.261126E-02 -1.010361E+00
+# MD step 9
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.403657E+00  9.376103E-01 -3.380928E-02 -1.347783E+00
+# MD step 10
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.359176E+00  9.343543E-01 -3.459861E-02 -1.302280E+00
+# MD step 11
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.099114E+00  9.306845E-01 -3.496973E-02 -1.055474E+00
+# MD step 12
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -9.415654E-01  9.267067E-01 -3.491814E-02 -9.049138E-01
+# MD step 13
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.275413E+00  9.225354E-01 -3.444447E-02 -1.208390E+00
+# MD step 14
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.721304E+00  9.182911E-01 -3.355443E-02 -1.611471E+00
+# MD step 15
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.438072E+00  9.140961E-01 -3.225880E-02 -1.344023E+00
+# MD step 16
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.340923E+00  9.100713E-01 -3.057323E-02 -1.248159E+00
+# MD step 17
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.173336E+00  9.063327E-01 -2.851810E-02 -1.089280E+00
+# MD step 18
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.168839E+00  9.029882E-01 -2.611824E-02 -1.079032E+00
+# MD step 19
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.094774E+00  9.001341E-01 -2.340268E-02 -1.006509E+00
+# MD step 20
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.094531E+00  8.978528E-01 -2.040422E-02 -1.001048E+00
+# MD step 21
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.104802E+00  8.962099E-01 -1.715913E-02 -1.005513E+00
+# MD step 22
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.681857E+00  8.952530E-01 -1.370662E-02 -1.517958E+00
+# MD step 23
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.730253E+00  8.950095E-01 -1.008842E-02 -1.557622E+00
+# MD step 24
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.409228E+00  8.954865E-01 -6.348281E-03 -1.267629E+00
+# MD step 25
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.274152E+00  8.966703E-01 -2.531402E-03 -1.144764E+00
+# MD step 26
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.382406E+00  8.985266E-01  1.316075E-03 -1.240946E+00
+# MD step 27
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.422633E+00  9.010021E-01  5.147644E-03 -1.277157E+00
+# MD step 28
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.598824E+00  9.040252E-01  8.916990E-03 -1.437316E+00
+# MD step 29
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.552687E+00  9.075090E-01  1.257855E-02 -1.397662E+00
+# MD step 30
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.177462E+00  9.113528E-01  1.608806E-02 -1.058421E+00
+# MD step 31
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.121848E+00  9.154459E-01  1.940310E-02 -1.009229E+00
+# MD step 32
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.358233E+00  9.196704E-01  2.248360E-02 -1.228449E+00
+# MD step 33
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.158291E+00  9.239043E-01  2.529233E-02 -1.046782E+00
+# MD step 34
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -9.120361E-01  9.280257E-01  2.779532E-02 -8.205982E-01
+# MD step 35
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.250360E+00  9.319157E-01  2.996233E-02 -1.137308E+00
+# MD step 36
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.415783E+00  9.354622E-01  3.176716E-02 -1.294694E+00
+# MD step 37
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.662445E+00  9.385628E-01  3.318800E-02 -1.529160E+00
+# MD step 38
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.313152E+00  9.411283E-01  3.420767E-02 -1.203651E+00
+# MD step 39
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.320341E+00  9.430847E-01  3.481384E-02 -1.212361E+00
+# MD step 40
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.411107E+00  9.443755E-01  3.499919E-02 -1.299563E+00
+# MD step 41
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -9.786069E-01  9.449636E-01  3.476147E-02 -8.918996E-01
+# MD step 42
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.108274E+00  9.448319E-01  3.410357E-02 -1.014911E+00
+# MD step 43
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.109702E+00  9.439844E-01  3.303342E-02 -1.016359E+00
+# MD step 44
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -9.587382E-01  9.424453E-01  3.156398E-02 -8.738110E-01
+# MD step 45
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.178547E+00  9.402592E-01  2.971300E-02 -1.080202E+00
+# MD step 46
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.226197E+00  9.374889E-01  2.750285E-02 -1.123762E+00
+# MD step 47
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.678814E+00  9.342145E-01  2.496025E-02 -1.545055E+00
+# MD step 48
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.401330E+00  9.305302E-01  2.211594E-02 -1.283401E+00
+# MD step 49
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.366891E+00  9.265424E-01  1.900430E-02 -1.248874E+00
+# MD step 50
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.645036E+00  9.223659E-01  1.566293E-02 -1.502879E+00
+# MD step 51
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.826924E+00  9.181212E-01  1.213224E-02 -1.666199E+00
+# MD step 52
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.777338E+00  9.139307E-01  8.454889E-03 -1.616637E+00
+# MD step 53
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.414692E+00  9.099152E-01  4.675340E-03 -1.282995E+00
+# MD step 54
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.218783E+00  9.061904E-01  8.392767E-04 -1.103689E+00
+# MD step 55
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.858329E+00  9.028637E-01 -3.006931E-03 -1.680532E+00
+# MD step 56
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.692783E+00  9.000311E-01 -6.816792E-03 -1.529693E+00
+# MD step 57
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.796239E+00  8.977743E-01 -1.054425E-02 -1.622084E+00
+# MD step 58
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.797764E+00  8.961581E-01 -1.414426E-02 -1.623756E+00
+# MD step 59
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.471008E+00  8.952294E-01 -1.757329E-02 -1.332622E+00
+# MD step 60
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.181886E+00  8.950148E-01 -2.078990E-02 -1.076413E+00
+# MD step 61
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.433637E+00  8.955206E-01 -2.375520E-02 -1.305124E+00
+# MD step 62
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.454619E+00  8.967321E-01 -2.643336E-02 -1.328107E+00
+# MD step 63
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.312759E+00  8.986144E-01 -2.879199E-02 -1.205537E+00
+# MD step 64
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.619670E+00  9.011133E-01 -3.080260E-02 -1.487262E+00
+# MD step 65
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.701516E+00  9.041567E-01 -3.244086E-02 -1.567768E+00
+# MD step 66
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.772051E+00  9.076568E-01 -3.368699E-02 -1.638990E+00
+# MD step 67
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.208177E+00  9.115128E-01 -3.452592E-02 -1.132740E+00
+# MD step 68
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.211609E+00  9.156136E-01 -3.494750E-02 -1.141364E+00
+# MD step 69
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.200966E+00  9.198407E-01 -3.494665E-02 -1.136843E+00
+# MD step 70
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.385666E+00  9.240725E-01 -3.452337E-02 -1.312357E+00
+# MD step 71
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.360606E+00  9.281869E-01 -3.368277E-02 -1.294160E+00
+# MD step 72
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.138612E+00  9.320652E-01 -3.243503E-02 -1.091492E+00
+# MD step 73
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -8.156644E-01  9.355957E-01 -3.079521E-02 -7.919439E-01
+# MD step 74
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.006026E+00  9.386765E-01 -2.878315E-02 -9.713512E-01
+# MD step 75
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -9.788174E-01  9.412189E-01 -2.642317E-02 -9.461515E-01
+# MD step 76
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -9.837925E-01  9.431496E-01 -2.374378E-02 -9.502574E-01
+# MD step 77
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -9.746349E-01  9.444128E-01 -2.077739E-02 -9.400801E-01
+# MD step 78
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -9.769137E-01  9.449722E-01 -1.755985E-02 -9.397498E-01
+# MD step 79
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.440856E+00  9.448116E-01 -1.413004E-02 -1.374688E+00
+# MD step 80
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.650367E+00  9.439357E-01 -1.052943E-02 -1.567779E+00
+# MD step 81
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.406619E+00  9.423698E-01 -6.801547E-03 -1.331965E+00
+# MD step 82
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.484209E+00  9.401589E-01 -2.991446E-03 -1.398205E+00
+# MD step 83
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.433372E+00  9.373668E-01  8.548149E-04 -1.342794E+00
+# MD step 84
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.450123E+00  9.340740E-01  4.690743E-03 -1.350141E+00
+# MD step 85
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.715062E+00  9.303755E-01  8.469970E-03 -1.587772E+00
+# MD step 86
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.517065E+00  9.263778E-01  1.214681E-02 -1.394123E+00
+# MD step 87
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.540125E+00  9.221962E-01  1.567683E-02 -1.405840E+00
+# MD step 88
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.494180E+00  9.179514E-01  1.901735E-02 -1.354127E+00
+# MD step 89
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.550658E+00  9.137656E-01  2.212799E-02 -1.396718E+00
+# MD step 90
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.553919E+00  9.097595E-01  2.497115E-02 -1.390975E+00
+# MD step 91
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.588339E+00  9.060487E-01  2.751246E-02 -1.414185E+00
+# MD step 92
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.467511E+00  9.027401E-01  2.972121E-02 -1.297951E+00
+# MD step 93
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.642122E+00  8.999291E-01  3.157069E-02 -1.449382E+00
+# MD step 94
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.492080E+00  8.976968E-01  3.303856E-02 -1.309777E+00
+# MD step 95
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.402025E+00  8.961074E-01  3.410706E-02 -1.225801E+00
+# MD step 96
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.388061E+00  8.952070E-01  3.476328E-02 -1.211482E+00
+# MD step 97
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.726096E+00  8.950213E-01  3.499929E-02 -1.513567E+00
+# MD step 98
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.359928E+00  8.955557E-01  3.481223E-02 -1.186715E+00
+# MD step 99
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.734009E+00  8.967949E-01  3.420438E-02 -1.524376E+00
+# MD step 100
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.781983E+00  8.987031E-01  3.318306E-02 -1.571652E+00
+# MD step 101
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.345383E+00  9.012253E-01  3.176064E-02 -1.183870E+00
+# MD step 102
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.776157E+00  9.042888E-01  2.995430E-02 -1.579072E+00
+# MD step 103
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.880315E+00  9.078053E-01  2.778587E-02 -1.681736E+00
+# MD step 104
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.852833E+00  9.116733E-01  2.528158E-02 -1.666130E+00
+# MD step 105
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.290547E+00  9.157814E-01  2.247169E-02 -1.161279E+00
+# MD step 106
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.198124E+00  9.200111E-01  1.939016E-02 -1.084448E+00
+# MD step 107
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.112082E+00  9.242405E-01  1.607425E-02 -1.012975E+00
+# MD step 108
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.035923E+00  9.283476E-01  1.256404E-02 -9.500333E-01
+# MD step 109
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.273021E+00  9.322141E-01  8.901959E-03 -1.178429E+00
+# MD step 110
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.201482E+00  9.357285E-01  5.132270E-03 -1.119458E+00
+# MD step 111
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.311999E+00  9.387893E-01  1.300543E-03 -1.230470E+00
+# MD step 112
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.546727E+00  9.413085E-01 -2.546904E-03 -1.458344E+00
+# MD step 113
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.780462E+00  9.432133E-01 -6.363565E-03 -1.685358E+00
+# MD step 114
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.611397E+00  9.444489E-01 -1.010330E-02 -1.531424E+00
+# MD step 115
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.605768E+00  9.449796E-01 -1.372092E-02 -1.530384E+00
+# MD step 116
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.624215E+00  9.447902E-01 -1.717267E-02 -1.550767E+00
+# MD step 117
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.506473E+00  9.438860E-01 -2.041685E-02 -1.441210E+00
+# MD step 118
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.227816E+00  9.422932E-01 -2.341423E-02 -1.179026E+00
+# MD step 119
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.273160E+00  9.400577E-01 -2.612859E-02 -1.221406E+00
+# MD step 120
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.679550E+00  9.372438E-01 -2.852711E-02 -1.600884E+00
+# MD step 121
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.645675E+00  9.339329E-01 -3.058079E-02 -1.565511E+00
+# MD step 122
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.392522E+00  9.302202E-01 -3.226483E-02 -1.325365E+00
+# MD step 123
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.538193E+00  9.262129E-01 -3.355885E-02 -1.455777E+00
+# MD step 124
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.383045E+00  9.220265E-01 -3.444722E-02 -1.306965E+00
+# MD step 125
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.109712E+00  9.177816E-01 -3.491920E-02 -1.050522E+00
+# MD step 126
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -9.730707E-01  9.136007E-01 -3.496908E-02 -9.209459E-01
+# MD step 127
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -8.197327E-01  9.096043E-01 -3.459626E-02 -7.771014E-01
+# MD step 128
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -6.373573E-01  9.059076E-01 -3.380525E-02 -6.080113E-01
+# MD step 129
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -5.138777E-01  9.026172E-01 -3.260561E-02 -4.932652E-01
+# MD step 130
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -8.524219E-01  8.998280E-01 -3.101184E-02 -7.949384E-01
+# MD step 131
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -8.266713E-01  8.976203E-01 -2.904320E-02 -7.681068E-01
+# MD step 132
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -8.347732E-01  8.960579E-01 -2.672350E-02 -7.719508E-01
+# MD step 133
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.117612E+00  8.951857E-01 -2.408076E-02 -1.022027E+00
+# MD step 134
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -9.187789E-01  8.950289E-01 -2.114695E-02 -8.412607E-01
+# MD step 135
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.229081E+00  8.955920E-01 -1.795751E-02 -1.116838E+00
+# MD step 136
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.505266E+00  8.968588E-01 -1.455100E-02 -1.363061E+00
+# MD step 137
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.609541E+00  8.987928E-01 -1.096861E-02 -1.456503E+00
+# MD step 138
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.963553E+00  9.013383E-01 -7.253630E-03 -1.776363E+00
+# MD step 139
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.905818E+00  9.044217E-01 -3.450970E-03 -1.726785E+00
+# MD step 140
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.751866E+00  9.079543E-01  3.934059E-04 -1.590257E+00
+# MD step 141
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.757529E+00  9.118341E-01  4.233026E-03 -1.598715E+00
+# MD step 142
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.469694E+00  9.159494E-01  8.021478E-03 -1.338818E+00
+# MD step 143
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.235746E+00  9.201815E-01  1.171297E-02 -1.126332E+00
+# MD step 144
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.377480E+00  9.244083E-01  1.526287E-02 -1.259245E+00
+# MD step 145
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.557330E+00  9.285080E-01  1.862829E-02 -1.428697E+00
+# MD step 146
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.786410E+00  9.323625E-01  2.176852E-02 -1.645285E+00
+# MD step 147
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.506712E+00  9.358605E-01  2.464562E-02 -1.387007E+00
+# MD step 148
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.549004E+00  9.389013E-01  2.722482E-02 -1.428801E+00
+# MD step 149
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.695537E+00  9.413971E-01  2.947492E-02 -1.568426E+00
+# MD step 150
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.509446E+00  9.432761E-01  3.136873E-02 -1.394235E+00
+# MD step 151
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.653401E+00  9.444839E-01  3.288337E-02 -1.530553E+00
+# MD step 152
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.550595E+00  9.449859E-01  3.400052E-02 -1.433161E+00
+# MD step 153
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.705592E+00  9.447676E-01  3.470668E-02 -1.578599E+00
+# MD step 154
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.601764E+00  9.438352E-01  3.499331E-02 -1.478773E+00
+# MD step 155
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.568326E+00  9.422156E-01  3.485695E-02 -1.444858E+00
+# MD step 156
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.438738E+00  9.399555E-01  3.429924E-02 -1.320110E+00
+# MD step 157
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.447493E+00  9.371201E-01  3.332693E-02 -1.325243E+00
+# MD step 158
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.481429E+00  9.337911E-01  3.195177E-02 -1.353509E+00
+# MD step 159
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.532784E+00  9.300645E-01  3.019039E-02 -1.397509E+00
+# MD step 160
+>Blue_moon
+       lambda        |z|^(-1/2)    GkT           |z|^(-1/2)*(lambda+GkT)
+  b_m> -1.442552E+00  9.260478E-01  2.806407E-02 -1.309883E+00

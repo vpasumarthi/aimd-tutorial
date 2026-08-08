@@ -4,7 +4,9 @@ logo: ""
 copyright: "2026"
 
 execute:
-  execute_notebooks: "off"
+  execute_notebooks: "force"
+  timeout: 600
+  allow_errors: false
 
 exclude_patterns:
   - CLAUDE.md

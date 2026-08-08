@@ -1,0 +1,4 @@
+ase==3.25.0
+MDAnalysis==2.9.0
+numpy==2.4.4
+

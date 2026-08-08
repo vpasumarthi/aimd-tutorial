@@ -1,0 +1,27 @@
+{
+  "source_doi": "10.24435/materialscloud:2019.0030/v1",
+  "source_file": "Bulk_H2O_n64_trajectory.zip",
+  "source_archive_md5": "f31c68762326ff42a6146b3827ba8280",
+  "source_frame_count": 20039,
+  "source_timestep_fs": 0.5,
+  "composition": "O64H128 (64 H2O)",
+  "cell_angstrom": [
+    12.42,
+    12.42,
+    12.42
+  ],
+  "license": "CC BY 4.0",
+  "transformations": [
+    "selected every 40th frame without removing atoms",
+    "wrapped Cartesian coordinates into the published cubic cell",
+    "converted deposited XYZ text to gzip-compressed extended XYZ"
+  ],
+  "selected_frame_count": 501,
+  "first_source_frame": 0,
+  "last_source_frame": 20000,
+  "source_stride": 40,
+  "output_timestep_fs": 20.0,
+  "selected_duration_fs": 10000.0,
+  "max_abs_fractional_step": 0.06567949389694033,
+  "max_fractional_rewrap_error": 5.551115123125783e-16
+}

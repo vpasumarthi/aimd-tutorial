@@ -27,21 +27,19 @@ The goal is not to build a large course. The goal is a compact, credible, runnab
 - L: Cross-notebook work or data/model packaging.
 - XL: Split before implementation.
 
-## Current Snapshot - 2026-05-31
+## Current Snapshot - 2026-08-08
 
-- Jupyter Book scaffold exists with `_config.yml`, `_toc.yml`, `intro.md`, and three notebooks.
-- Current notebooks:
+- The Jupyter Book scaffold, project README, landing page, table of contents, and GitHub Pages workflow are present.
+- All three notebooks execute end to end against the included tutorial data:
   - `notebooks/01_bulk_water.ipynb`
   - `notebooks/02_water_on_pt111.ipynb`
   - `notebooks/03_constrained_md.ipynb`
-- GitHub Pages workflow exists at `.github/workflows/deploy.yml`.
-- `_build/html/` exists locally from a prior build.
-- `requirements.txt` pins Jupyter Book, ASE, pymatgen, numpy, scipy, matplotlib, and nglview.
-- `data/bulk_water/`, `data/water_pt111/`, and `data/constrained_md/` currently contain only `.gitkeep`.
-- The notebooks reference precomputed VASP outputs under `data/...`, so fully runnable analysis is not yet guaranteed.
-- No `README.md` exists.
-- `AGENTS.md` has external-review TODOs for Matlantis and a Ray Shan LinkedIn post.
-- Only unrelated working-tree changes observed before this roadmap were agent-structure files: `CLAUDE.md` symlink state and untracked `AGENTS.md`.
+- Bulk-water and Pt-water analyses use compact temporal subsets of public CC BY 4.0 trajectories. Their provenance, transformations, checksums, and regeneration paths are documented beside the data.
+- Constrained-MD analysis uses deterministic files with `.synthetic` suffixes and explicit in-file and notebook labels.
+- The notebooks and repository contain no VASP binaries, POTCAR data, or proprietary VASP output.
+- A clean temporary Jupyter Book build with warnings treated as errors succeeded on 2026-08-08, after all three notebooks were executed separately into temporary outputs.
+- The tracked notebooks remain output-free. Jupyter Book executes them on every build, fails on execution errors, and renders 11 static plots.
+- External-review TODOs for the Matlantis tutorial and Ray Shan post remain in `AGENTS.md`.
 
 ## Product Goals
 
@@ -133,12 +131,12 @@ Scope:
 - sample trajectories and analysis inputs
 
 Representative tasks:
-- P0 M: Audit all notebooks for missing data, runtime failures, and unclear Colab behavior.
-- P0 M: Decide sample-data strategy: curated tiny VASP outputs, synthetic mock data, or generation scripts.
-- P1 M: Add minimal bulk-water sample data or graceful fallback cells.
-- P1 M: Add minimal Pt-water sample data or graceful fallback cells.
-- P1 M: Add minimal constrained-MD REPORT samples or graceful fallback cells.
-- P1 M: Add a data README with provenance, licensing, and file-size policy.
+- [x] P0 M: Audit all notebooks for missing data, runtime failures, and unclear Colab behavior.
+- [x] P0 M: Decide sample-data strategy: curated public subsets for trajectory analysis and synthetic REPORT excerpts for constrained MD.
+- [x] P1 M: Add minimal bulk-water sample data and regeneration instructions.
+- [x] P1 M: Add minimal Pt-water sample data and regeneration instructions.
+- [x] P1 M: Add minimal constrained-MD REPORT samples and a deterministic generator.
+- [x] P1 M: Add data READMEs with provenance and licensing; keep tracked derivatives compact.
 
 ### AIMD Pedagogy
 
@@ -149,9 +147,9 @@ Scope:
 - assumptions and caveats
 
 Representative tasks:
-- P1 M: Review bulk-water notebook for clarity, caveats, and analysis flow.
-- P1 M: Review water-on-Pt(111) notebook for surface-specific interpretation.
-- P1 M: Review constrained-MD notebook for Blue-Moon clarity and correctness.
+- [x] P1 M: Review bulk-water notebook for clarity, caveats, and analysis flow.
+- [x] P1 M: Review water-on-Pt(111) notebook for surface-specific interpretation.
+- [x] P1 M: Review constrained-MD notebook for Blue-Moon clarity and correctness.
 - P1 S: Add a glossary or short prerequisites page if needed.
 - P2 M: Add a "common AIMD mistakes" section.
 
@@ -164,9 +162,9 @@ Scope:
 - VASP licensing boundaries
 
 Representative tasks:
-- P1 M: Audit INCAR/KPOINTS/POSCAR guidance for safe tutorial defaults.
+- [ ] P1 M: Complete a dedicated INCAR/KPOINTS/POSCAR audit. The current examples are labeled as teaching sketches that require convergence tests.
 - P1 M: Add a generic HPC run checklist without cluster-specific secrets.
-- P1 S: Clarify POTCAR/licensing limitations.
+- [x] P1 S: Clarify POTCAR/licensing limitations.
 - P2 M: Add sample Slurm script templates if useful.
 - P2 S: Add notes on output files needed for each analysis.
 
@@ -179,8 +177,8 @@ Scope:
 - mobile/desktop rendering
 
 Representative tasks:
-- P1 M: Verify rendered notebook pages for plot readability and broken widgets.
-- P1 S: Replace fragile interactive visualizations with static fallbacks where needed.
+- [x] P1 M: Verify rendered notebook pages for plot readability and broken widgets.
+- [x] P1 S: Use static Matplotlib and ASE plots throughout; no interactive widget output remains.
 - P2 M: Add clean static figures for the landing page or project showcase.
 - P2 S: Check headings, anchors, and notebook navigation.
 
@@ -312,4 +310,4 @@ Acceptance:
 
 ## Recommended Next Task
 
-Start with **Notebook Runnability Audit**. The site can build with notebook execution disabled, but a reader who opens the notebooks will likely hit missing `data/...` files unless sample data or graceful fallback behavior is added.
+Have the maintainer review and commit the runnable-notebook MVP. Then validate the deploy workflow from the committed tree and add the portfolio link after the published site reflects this version.
