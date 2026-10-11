@@ -2,6 +2,7 @@
   "source_doi": "10.24435/materialscloud:2019.0030/v1",
   "source_file": "Bulk_H2O_n64_trajectory.zip",
   "source_archive_md5": "f31c68762326ff42a6146b3827ba8280",
+  "output_sha256": "e8e49c7beeded0226aa705de7ca098ce5ddd5a2157baa33bf6b7ae7e5333186b",
   "source_frame_count": 20039,
   "source_timestep_fs": 0.5,
   "composition": "O64H128 (64 H2O)",

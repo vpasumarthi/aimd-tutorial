@@ -29,9 +29,42 @@ and this derivative does not restore precision absent from the source. It is not
 VASP output. Exact frame indices and transformations are recorded in
 `pt144_water151.metadata.json`.
 
+The tracked derivative has SHA-256 checksum
+`50dab8202e942e797cd6fd2691e76c7760ab6fb322069be59bca5c1aee3f6c1a`.
+The same value is recorded as `output_sha256` in the metadata.
+This checksum identifies the compressed bytes. Regeneration writes a new
+checksum; gzip headers can change even when the trajectory content is unchanged.
+
 The source archive MD5 is `8709fadbac24b794885c5d634f019dd2`. The derivative
 is suitable for density, orientation, and lateral pair-correlation tutorials.
 
-Regenerate it with `scripts/make_pt_water_subset.py` after downloading the full
-source archive to temporary storage. Attribution and this notice must accompany
-redistributed copies or derivatives.
+From the repository root, regenerate the derivative after downloading the full
+source archive to temporary storage. Pass `--metadata` because the tracked
+metadata filename is not the script default.
+
+```bash
+python3 scripts/make_pt_water_subset.py \
+  /tmp/IF-Pt-111-225-H2O-X-AIMD_Le_2017_PhysRevLett.traj.zip \
+  data/water_pt111/pt144_water151.extxyz.gz \
+  --metadata data/water_pt111/pt144_water151.metadata.json
+```
+
+Verify the tracked bytes against the recorded checksum with only Python's
+standard library:
+
+```bash
+python3 - <<'PY'
+import hashlib
+import json
+from pathlib import Path
+
+data = Path("data/water_pt111/pt144_water151.extxyz.gz")
+metadata = Path("data/water_pt111/pt144_water151.metadata.json")
+actual = hashlib.sha256(data.read_bytes()).hexdigest()
+expected = json.loads(metadata.read_text())["output_sha256"]
+assert actual == expected, f"SHA-256 mismatch: {actual} != {expected}"
+print(actual)
+PY
+```
+
+Attribution and this notice must accompany redistributed copies or derivatives.

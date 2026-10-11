@@ -42,6 +42,14 @@ def md5sum(path: Path) -> str:
     return digest.hexdigest()
 
 
+def sha256sum(path: Path) -> str:
+    digest = hashlib.sha256()
+    with path.open("rb") as handle:
+        for chunk in iter(lambda: handle.read(1024 * 1024), b""):
+            digest.update(chunk)
+    return digest.hexdigest()
+
+
 def find_members(archive: ZipFile) -> tuple[str, str]:
     pdb_files = [name for name in archive.namelist() if name.lower().endswith(".pdb")]
     xtc_files = [name for name in archive.namelist() if name.lower().endswith(".xtc")]
@@ -120,6 +128,7 @@ def main() -> None:
         "source_doi": "10.12463/AI4EC/8NPZZC",
         "source_file": "IF-Pt-111-225-H2O-X-AIMD_Le_2017_PhysRevLett.traj.zip",
         "source_archive_md5": checksum,
+        "output_sha256": sha256sum(args.output),
         "source_frame_count": source_frame_count,
         "selected_frame_count": len(frames),
         "first_source_frame": int(frames[0].info["source_frame"]),

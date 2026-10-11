@@ -23,11 +23,44 @@ wrapped into the published cell and the deposited XYZ is represented as
 gzip-compressed extended XYZ. It is not VASP output. Exact machine-readable
 details are in `bulk_water_64.metadata.json`.
 
+The tracked derivative has SHA-256 checksum
+`e8e49c7beeded0226aa705de7ca098ce5ddd5a2157baa33bf6b7ae7e5333186b`.
+The same value is recorded as `output_sha256` in the metadata.
+This checksum identifies the compressed bytes. Regeneration writes a new
+checksum; gzip headers can change even when the trajectory content is unchanged.
+
 The source archive contains 20,039 frames at 0.5 fs spacing. Its MD5 checksum is
 `f31c68762326ff42a6146b3827ba8280`. The tutorial derivative is suitable for RDF
 and qualitative MSD demonstrations, but its short, thinned time series is not a
 converged transport calculation.
 
-Regenerate it with `scripts/make_bulk_water_subset.py` after downloading the
-source archive to temporary storage. Attribution and this notice must accompany
-redistributed copies or derivatives.
+From the repository root, regenerate the derivative after downloading the
+source archive to temporary storage. Pass `--metadata` because the tracked
+metadata filename is not the script default.
+
+```bash
+python3 scripts/make_bulk_water_subset.py \
+  /tmp/Bulk_H2O_n64_trajectory.zip \
+  data/bulk_water/bulk_water_64.extxyz.gz \
+  --metadata data/bulk_water/bulk_water_64.metadata.json
+```
+
+Verify the tracked bytes against the recorded checksum with only Python's
+standard library:
+
+```bash
+python3 - <<'PY'
+import hashlib
+import json
+from pathlib import Path
+
+data = Path("data/bulk_water/bulk_water_64.extxyz.gz")
+metadata = Path("data/bulk_water/bulk_water_64.metadata.json")
+actual = hashlib.sha256(data.read_bytes()).hexdigest()
+expected = json.loads(metadata.read_text())["output_sha256"]
+assert actual == expected, f"SHA-256 mismatch: {actual} != {expected}"
+print(actual)
+PY
+```
+
+Attribution and this notice must accompany redistributed copies or derivatives.

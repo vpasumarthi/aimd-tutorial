@@ -41,6 +41,14 @@ def md5sum(path: Path) -> str:
     return digest.hexdigest()
 
 
+def sha256sum(path: Path) -> str:
+    digest = hashlib.sha256()
+    with path.open("rb") as handle:
+        for chunk in iter(lambda: handle.read(1024 * 1024), b""):
+            digest.update(chunk)
+    return digest.hexdigest()
+
+
 def read_selected_frames(source_zip: Path) -> tuple[list[Atoms], int]:
     selected: list[Atoms] = []
     source_count = 0
@@ -165,6 +173,7 @@ def main() -> None:
         "source_doi": "10.24435/materialscloud:2019.0030/v1",
         "source_file": "Bulk_H2O_n64_trajectory.zip",
         "source_archive_md5": checksum,
+        "output_sha256": sha256sum(args.output),
         "source_frame_count": source_count,
         "source_timestep_fs": SOURCE_TIMESTEP_FS,
         "composition": "O64H128 (64 H2O)",

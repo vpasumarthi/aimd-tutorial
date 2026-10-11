@@ -2,6 +2,7 @@
   "source_doi": "10.12463/AI4EC/8NPZZC",
   "source_file": "IF-Pt-111-225-H2O-X-AIMD_Le_2017_PhysRevLett.traj.zip",
   "source_archive_md5": "8709fadbac24b794885c5d634f019dd2",
+  "output_sha256": "50dab8202e942e797cd6fd2691e76c7760ab6fb322069be59bca5c1aee3f6c1a",
   "source_frame_count": 17091,
   "selected_frame_count": 503,
   "first_source_frame": 0,
