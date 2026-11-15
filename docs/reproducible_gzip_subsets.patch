@@ -1,0 +1,327 @@
+diff --git a/data/bulk_water/README.md b/data/bulk_water/README.md
+index 8633802..f46d936 100644
+--- a/data/bulk_water/README.md
++++ b/data/bulk_water/README.md
+@@ -23,11 +23,42 @@ wrapped into the published cell and the deposited XYZ is represented as
+ gzip-compressed extended XYZ. It is not VASP output. Exact machine-readable
+ details are in `bulk_water_64.metadata.json`.
+ 
++The tracked derivative has SHA-256 checksum
++`531f6a7e5e9ce102b2ded266a2ddcc8e73a09c97123a328c81d3d9b47e6670ba`.
++The same value is recorded as `output_sha256` in the metadata.
++
+ The source archive contains 20,039 frames at 0.5 fs spacing. Its MD5 checksum is
+ `f31c68762326ff42a6146b3827ba8280`. The tutorial derivative is suitable for RDF
+ and qualitative MSD demonstrations, but its short, thinned time series is not a
+ converged transport calculation.
+ 
+-Regenerate it with `scripts/make_bulk_water_subset.py` after downloading the
+-source archive to temporary storage. Attribution and this notice must accompany
+-redistributed copies or derivatives.
++From the repository root, regenerate the derivative after downloading the
++source archive to temporary storage. Pass `--metadata` because the tracked
++metadata filename is not the script default.
++
++```bash
++python3 scripts/make_bulk_water_subset.py \
++  /tmp/Bulk_H2O_n64_trajectory.zip \
++  data/bulk_water/bulk_water_64.extxyz.gz \
++  --metadata data/bulk_water/bulk_water_64.metadata.json
++```
++
++Verify the tracked bytes against the recorded checksum with only Python's
++standard library:
++
++```bash
++python3 - <<'PY'
++import hashlib
++import json
++from pathlib import Path
++
++data = Path("data/bulk_water/bulk_water_64.extxyz.gz")
++metadata = Path("data/bulk_water/bulk_water_64.metadata.json")
++actual = hashlib.sha256(data.read_bytes()).hexdigest()
++expected = json.loads(metadata.read_text())["output_sha256"]
++assert actual == expected, f"SHA-256 mismatch: {actual} != {expected}"
++print(actual)
++PY
++```
++
++Attribution and this notice must accompany redistributed copies or derivatives.
+diff --git a/data/bulk_water/bulk_water_64.extxyz.gz b/data/bulk_water/bulk_water_64.extxyz.gz
+index 13f9e57930c0432d73951c0842129789e42ee66d..82569bd4a928c91c5a032bb743df739852bbb686 100644
+GIT binary patch
+delta 116
+zcmWl`y9vTj06@{a_<P20{F~-FlC2wL4U1a|0l`(oUI^H_f>u@*4xo6>vo3FSnQ@58
+zU;5o6K~iZ*Q(DrNjzsB7COzrPK!!4svE(w5smx?93t7ra)@O=q2=B`y6rW9e-K*W{
+GxJ`aB@*y$+
+
+delta 143
+zcmX?cG~@Bn40-u(4vuq-xmisAlS*^4<I59EQj6lvO!QJKN-8R=7#g`+xfolym|D4*
+zTe(<Txma7d*jl;RTe&z|xj0+7fU?}JTs*B@yscb(tz7)ATmr3Jf~{Oatz5#bTq3Pp
+vqODwFtz6=*ToSEZl3Tf?4ly!5-+q=+>azkL1H=FS%nUCt_C-#a7{CAkS_mqO
+
+diff --git a/data/bulk_water/bulk_water_64.metadata.json b/data/bulk_water/bulk_water_64.metadata.json
+index 52b71f2..60b0459 100644
+--- a/data/bulk_water/bulk_water_64.metadata.json
++++ b/data/bulk_water/bulk_water_64.metadata.json
+@@ -2,6 +2,7 @@
+   "source_doi": "10.24435/materialscloud:2019.0030/v1",
+   "source_file": "Bulk_H2O_n64_trajectory.zip",
+   "source_archive_md5": "f31c68762326ff42a6146b3827ba8280",
++  "output_sha256": "531f6a7e5e9ce102b2ded266a2ddcc8e73a09c97123a328c81d3d9b47e6670ba",
+   "source_frame_count": 20039,
+   "source_timestep_fs": 0.5,
+   "composition": "O64H128 (64 H2O)",
+diff --git a/data/water_pt111/README.md b/data/water_pt111/README.md
+index 588d293..eabc61b 100644
+--- a/data/water_pt111/README.md
++++ b/data/water_pt111/README.md
+@@ -29,9 +29,40 @@ and this derivative does not restore precision absent from the source. It is not
+ VASP output. Exact frame indices and transformations are recorded in
+ `pt144_water151.metadata.json`.
+ 
++The tracked derivative has SHA-256 checksum
++`c5c4db8553d43ab8514f318f35f8eda7cae132229ac21f3c17ce1d98349d93c4`.
++The same value is recorded as `output_sha256` in the metadata.
++
+ The source archive MD5 is `8709fadbac24b794885c5d634f019dd2`. The derivative
+ is suitable for density, orientation, and lateral pair-correlation tutorials.
+ 
+-Regenerate it with `scripts/make_pt_water_subset.py` after downloading the full
+-source archive to temporary storage. Attribution and this notice must accompany
+-redistributed copies or derivatives.
++From the repository root, regenerate the derivative after downloading the full
++source archive to temporary storage. Pass `--metadata` because the tracked
++metadata filename is not the script default.
++
++```bash
++python3 scripts/make_pt_water_subset.py \
++  /tmp/IF-Pt-111-225-H2O-X-AIMD_Le_2017_PhysRevLett.traj.zip \
++  data/water_pt111/pt144_water151.extxyz.gz \
++  --metadata data/water_pt111/pt144_water151.metadata.json
++```
++
++Verify the tracked bytes against the recorded checksum with only Python's
++standard library:
++
++```bash
++python3 - <<'PY'
++import hashlib
++import json
++from pathlib import Path
++
++data = Path("data/water_pt111/pt144_water151.extxyz.gz")
++metadata = Path("data/water_pt111/pt144_water151.metadata.json")
++actual = hashlib.sha256(data.read_bytes()).hexdigest()
++expected = json.loads(metadata.read_text())["output_sha256"]
++assert actual == expected, f"SHA-256 mismatch: {actual} != {expected}"
++print(actual)
++PY
++```
++
++Attribution and this notice must accompany redistributed copies or derivatives.
+diff --git a/data/water_pt111/pt144_water151.extxyz.gz b/data/water_pt111/pt144_water151.extxyz.gz
+index 073df693d4ad3b4fda7875e4350e7fe63768e122..5a0c880211ea87cd3ad7627af8ffb93ebece9358 100644
+GIT binary patch
+delta 220
+zcmWm6IZgrr06<X&MMe<B1qDUtv&f<%Zm8h2oX0bm@MB@+J#2}m@CKfMj*id({^YfP
+z`ZWuF*D}#(nD{Tbd`ALF%7$!8O12~|p=?V=va%yN$;+-3WKZ_xKn|rSM{+DBDa(nR
+zN=44(Tq0Tjt5TD?G~_~>(vr4x<WjEWTDo#0J-L-Txt9ldl)gO4v%JVahVnWg&PT!9
+RPcMqUJ7K)|7>)nti4_H%JTm|Q
+
+delta 249
+zcmWN`$u0u{0D$3{)>1!OJGD*iYAHi&ovY`N9vX>6A~K0`llbG{<UL%)GdOqyPvGVz
+zE~AI<^nJekgx?*N=($k%2(K=4*>xJ%>*u%4v~?3V;##Ynw(stP2PBl7<fTixrAK<D
+zAbrx=ei@KKDN0F(WLQRIRK{dnCS+2kq%6}iBeOCm^Abr#7GzPDWLZ{ZRn}x(s<I)Q
+zvL)M6lO5TWSoUOJ>e7${Ig}$gmJ>OBBPmAV#d|qQUaO@b2(m06B!5q5k6*vRKh7RP
+A9smFU
+
+diff --git a/data/water_pt111/pt144_water151.metadata.json b/data/water_pt111/pt144_water151.metadata.json
+index 91ec03b..5d2b376 100644
+--- a/data/water_pt111/pt144_water151.metadata.json
++++ b/data/water_pt111/pt144_water151.metadata.json
+@@ -2,6 +2,7 @@
+   "source_doi": "10.12463/AI4EC/8NPZZC",
+   "source_file": "IF-Pt-111-225-H2O-X-AIMD_Le_2017_PhysRevLett.traj.zip",
+   "source_archive_md5": "8709fadbac24b794885c5d634f019dd2",
++  "output_sha256": "c5c4db8553d43ab8514f318f35f8eda7cae132229ac21f3c17ce1d98349d93c4",
+   "source_frame_count": 17091,
+   "selected_frame_count": 503,
+   "first_source_frame": 0,
+diff --git a/notebooks/03_constrained_md.ipynb b/notebooks/03_constrained_md.ipynb
+index 43cccc8..9e02e46 100644
+--- a/notebooks/03_constrained_md.ipynb
++++ b/notebooks/03_constrained_md.ipynb
+@@ -290,7 +290,7 @@
+    "source": [
+     "### Integrate the free-energy gradient\n",
+     "\n",
+-    "The trapezoidal integral is referenced to the first window. The uncertainty shown is a simple independent-window propagation and is not a substitute for a full correlated-error analysis."
++    "The trapezoidal integral is referenced to the first window. Under the simple independent-window assumption, each window-gradient uncertainty is multiplied by its full coefficient in the cumulative trapezoid rule. An interior window contributes to both adjacent trapezoids, so those half-width coefficients are added before squaring. This is not a substitute for a full correlated-error analysis."
+    ]
+   },
+   {
+@@ -303,13 +303,32 @@
+     "delta_a = np.zeros_like(xi_values)\n",
+     "delta_a[1:] = cumulative_trapezoid(mean_gradients, xi_values)\n",
+     "\n",
+-    "segment_widths = np.diff(xi_values)\n",
+-    "segment_variances = (\n",
+-    "    (0.5 * segment_widths) ** 2\n",
+-    "    * (gradient_errors[:-1] ** 2 + gradient_errors[1:] ** 2)\n",
+-    ")\n",
+-    "delta_a_error = np.zeros_like(xi_values)\n",
+-    "delta_a_error[1:] = np.sqrt(np.cumsum(segment_variances))\n",
++    "def cumulative_trapezoid_error(x, y_error):\n",
++    "    x = np.asarray(x, dtype=float)\n",
++    "    y_error = np.asarray(y_error, dtype=float)\n",
++    "    if x.ndim != 1 or y_error.shape != x.shape or len(x) < 2:\n",
++    "        raise ValueError('x and y_error must be matching one-dimensional arrays')\n",
++    "    widths = np.diff(x)\n",
++    "    if np.any(widths <= 0) or np.any(y_error < 0):\n",
++    "        raise ValueError('x must increase and uncertainties must be non-negative')\n",
++    "\n",
++    "    variance = np.zeros_like(x)\n",
++    "    for end in range(1, len(x)):\n",
++    "        # Each endpoint has half weight; interior gradients receive the\n",
++    "        # sum of the half widths from their two adjacent trapezoids.\n",
++    "        weights = np.zeros(end + 1)\n",
++    "        weights[:-1] += 0.5 * widths[:end]\n",
++    "        weights[1:] += 0.5 * widths[:end]\n",
++    "        variance[end] = np.sum((weights * y_error[:end + 1]) ** 2)\n",
++    "    return np.sqrt(variance)\n",
++    "\n",
++    "\n",
++    "# Regression check: on a unit grid with unit uncertainties, the two\n",
++    "# interior half weights combine to one before their variance is taken.\n",
++    "test_error = cumulative_trapezoid_error(np.arange(5.0), np.ones(5))\n",
++    "np.testing.assert_allclose(test_error**2, [0.0, 0.5, 1.5, 2.5, 3.5])\n",
++    "\n",
++    "delta_a_error = cumulative_trapezoid_error(xi_values, gradient_errors)\n",
+     "\n",
+     "fig, ax = plt.subplots()\n",
+     "ax.plot(xi_values, delta_a, marker='o')\n",
+diff --git a/scripts/make_bulk_water_subset.py b/scripts/make_bulk_water_subset.py
+index ca0e436..2900a9a 100644
+--- a/scripts/make_bulk_water_subset.py
++++ b/scripts/make_bulk_water_subset.py
+@@ -9,10 +9,12 @@ and wraps coordinates into the published periodic cell.
+ from __future__ import annotations
+ 
+ import argparse
++import gzip
+ import hashlib
+ import json
+ import re
+ from collections import Counter
++from io import StringIO
+ from pathlib import Path
+ from zipfile import ZipFile
+ 
+@@ -41,6 +43,29 @@ def md5sum(path: Path) -> str:
+     return digest.hexdigest()
+ 
+ 
++def sha256sum(path: Path) -> str:
++    digest = hashlib.sha256()
++    with path.open("rb") as handle:
++        for chunk in iter(lambda: handle.read(1024 * 1024), b""):
++            digest.update(chunk)
++    return digest.hexdigest()
++
++
++def write_deterministic_extxyz(path: Path, frames: list[Atoms]) -> None:
++    """Write reproducible gzip-compressed extended XYZ bytes.
++
++    ASE uses the output filename and current time in a gzip header when given a
++    ``.gz`` path directly.  Serializing the text first and setting ``mtime``
++    explicitly keeps the redistributed derivative and its checksum stable.
++    """
++    text = StringIO()
++    write(text, frames, format="extxyz")
++    with path.open("wb") as raw, gzip.GzipFile(
++        fileobj=raw, mode="wb", mtime=0, filename=""
++    ) as compressed:
++        compressed.write(text.getvalue().encode("utf-8"))
++
++
+ def read_selected_frames(source_zip: Path) -> tuple[list[Atoms], int]:
+     selected: list[Atoms] = []
+     source_count = 0
+@@ -159,12 +184,13 @@ def main() -> None:
+     frames, source_count = read_selected_frames(args.source_zip)
+     validation = validate(frames)
+     args.output.parent.mkdir(parents=True, exist_ok=True)
+-    write(args.output, frames, format="extxyz")
++    write_deterministic_extxyz(args.output, frames)
+ 
+     metadata = {
+         "source_doi": "10.24435/materialscloud:2019.0030/v1",
+         "source_file": "Bulk_H2O_n64_trajectory.zip",
+         "source_archive_md5": checksum,
++        "output_sha256": sha256sum(args.output),
+         "source_frame_count": source_count,
+         "source_timestep_fs": SOURCE_TIMESTEP_FS,
+         "composition": "O64H128 (64 H2O)",
+diff --git a/scripts/make_pt_water_subset.py b/scripts/make_pt_water_subset.py
+index f6e3932..15549ac 100644
+--- a/scripts/make_pt_water_subset.py
++++ b/scripts/make_pt_water_subset.py
+@@ -8,10 +8,12 @@ frames only. It does not remove atoms, crop the slab, or manufacture VASP files.
+ from __future__ import annotations
+ 
+ import argparse
++import gzip
+ import hashlib
+ import json
+ import tempfile
+ from collections import Counter
++from io import StringIO
+ from pathlib import Path
+ from zipfile import ZipFile
+ 
+@@ -42,6 +44,29 @@ def md5sum(path: Path) -> str:
+     return digest.hexdigest()
+ 
+ 
++def sha256sum(path: Path) -> str:
++    digest = hashlib.sha256()
++    with path.open("rb") as handle:
++        for chunk in iter(lambda: handle.read(1024 * 1024), b""):
++            digest.update(chunk)
++    return digest.hexdigest()
++
++
++def write_deterministic_extxyz(path: Path, frames: list[Atoms]) -> None:
++    """Write reproducible gzip-compressed extended XYZ bytes.
++
++    ASE uses the output filename and current time in a gzip header when given a
++    ``.gz`` path directly.  Serializing the text first and setting ``mtime``
++    explicitly keeps the redistributed derivative and its checksum stable.
++    """
++    text = StringIO()
++    write(text, frames, format="extxyz")
++    with path.open("wb") as raw, gzip.GzipFile(
++        fileobj=raw, mode="wb", mtime=0, filename=""
++    ) as compressed:
++        compressed.write(text.getvalue().encode("utf-8"))
++
++
+ def find_members(archive: ZipFile) -> tuple[str, str]:
+     pdb_files = [name for name in archive.namelist() if name.lower().endswith(".pdb")]
+     xtc_files = [name for name in archive.namelist() if name.lower().endswith(".xtc")]
+@@ -115,11 +140,12 @@ def main() -> None:
+         raise ValueError("Composition changed between selected frames")
+ 
+     args.output.parent.mkdir(parents=True, exist_ok=True)
+-    write(args.output, frames, format="extxyz")
++    write_deterministic_extxyz(args.output, frames)
+     metadata = {
+         "source_doi": "10.12463/AI4EC/8NPZZC",
+         "source_file": "IF-Pt-111-225-H2O-X-AIMD_Le_2017_PhysRevLett.traj.zip",
+         "source_archive_md5": checksum,
++        "output_sha256": sha256sum(args.output),
+         "source_frame_count": source_frame_count,
+         "selected_frame_count": len(frames),
+         "first_source_frame": int(frames[0].info["source_frame"]),

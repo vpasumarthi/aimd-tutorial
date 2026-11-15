@@ -137,6 +137,7 @@ Representative tasks:
 - [x] P1 M: Add minimal Pt-water sample data and regeneration instructions.
 - [x] P1 M: Add minimal constrained-MD REPORT samples and a deterministic generator.
 - [x] P1 M: Add data READMEs with provenance and licensing; keep tracked derivatives compact.
+- [ ] P2 S: Make `make_bulk_water_subset.py` and `make_pt_water_subset.py` write byte-reproducible gzip (fixed `mtime`, empty filename); port the writer from `docs/reproducible_gzip_subsets.patch` (an uncommitted Codex worktree edit saved November 4; it no longer applies cleanly).
 
 ### AIMD Pedagogy
 
