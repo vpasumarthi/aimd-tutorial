@@ -308,6 +308,7 @@ Acceptance:
 10. P1 S: Add portfolio website link once publishable.
 11. P2 M: Review Matlantis tutorial for useful structure ideas.
 12. P2 S: Review Ray Shan tutorial-design post if accessible.
+13. P2 M: Simplify AIMD simulations for the reader (Vish, inbox note routed December 14, 2026).
 
 ## Recommended Next Task
 
