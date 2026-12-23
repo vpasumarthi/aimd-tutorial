@@ -1,0 +1,24 @@
+# TEACHING TEMPLATE: review every numerical choice for your system.
+# Supply window-specific POSCAR, licensed POTCAR, edited ICONST and site job script.
+SYSTEM   = REPLACE_WITH_SYSTEM_AND_WINDOW_ID
+PREC     = Normal
+ENCUT    = 500
+ALGO     = Normal
+EDIFF    = 1E-5
+ISMEAR   = 0
+SIGMA    = 0.05
+LREAL    = Auto
+NELMIN   = 4
+
+IBRION   = 0
+MDALGO   = 2
+SMASS    = 1.0
+POTIM    = 0.5
+NSW      = 5000
+TEBEG    = 350
+TEEND    = 350
+ISIF     = 2
+
+LBLUEOUT = .TRUE.
+LWAVE    = .FALSE.
+LCHARG   = .FALSE.

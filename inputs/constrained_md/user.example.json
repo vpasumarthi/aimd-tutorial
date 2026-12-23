@@ -1,0 +1,22 @@
+{
+  "route": "user",
+  "provenance": "REPLACE with system, VASP version, temperature, run IDs and sampling interval.",
+  "coordinate": "single O-H distance",
+  "coordinate_unit": "angstrom",
+  "gradient_unit": "eV/angstrom",
+  "n_blocks": 8,
+  "minimum_production": 40,
+  "check_window": 1.1,
+  "windows": [
+    {
+      "xi": 1.0,
+      "report": "window_1.00/REPORT",
+      "discard": 1000
+    },
+    {
+      "xi": 1.1,
+      "report": "window_1.10/REPORT",
+      "discard": 1000
+    }
+  ]
+}

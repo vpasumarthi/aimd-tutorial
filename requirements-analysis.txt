@@ -1,0 +1,4 @@
+# Minimal offline constrained-MD notebook and validator environment (Python 3.13).
+numpy==2.4.4
+scipy==1.16.0
+matplotlib==3.10.0
